@@ -31,3 +31,5 @@ Rafael Fernández Calvo define al delito informático como «la realización de 
 
 *Reproducción no autorizada de programas informáticos de protección Legal: Es la copia indiscriminada de programas con licencias de uso para copias de una sola persona, se le conoce también como piratería.
 
+*Ciberterrorismo: o Terrorismo Informático: Es el uso de medios de tecnologías de información, comunicación, informática, electrónica o similar con el propósito de generar terror o miedo generalizado en una población, clase dirigente o gobierno, causando con ello una violación a la libre voluntad de las personas.
+
